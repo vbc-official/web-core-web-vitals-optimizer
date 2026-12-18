@@ -1,0 +1,17 @@
+{
+  "name": "web-core-web-vitals-optimizer",
+  "displayName": "Core Web Vitals Optimization for LCP, INP, and CLS (Tối ưu Core Web Vitals cho chỉ số LCP, INP và CLS)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/web-core-web-vitals-optimizer",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Core Web Vitals Optimization for LCP, INP, and CLS | Tối ưu Core Web Vitals cho chỉ số LCP, INP và CLS - Chẩn đoán và tối ưu Largest Contentful Paint (LCP)",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply web-core-web-vitals-optimizer (Tối ưu Core Web Vitals cho chỉ số LCP, INP và CLS) to my current task",
+    "Validate inputs and checklist for web-core-web-vitals-optimizer"
+  ]
+}
